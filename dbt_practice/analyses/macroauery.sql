@@ -1,0 +1,1 @@
+select {{ multiply(3,16) }} as mulcol

@@ -1,6 +1,6 @@
 sources:
   - name: source
-    database: dbt
+    database: '{{ target.catalog }}'
     schema: source
     tables:
       - name: fact_sales
@@ -9,3 +9,4 @@ sources:
       - name: dim_date
       - name: dim_product
       - name: dim_store
+      - name: items

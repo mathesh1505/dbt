@@ -1,0 +1,15 @@
+version: 2
+
+snapshots:
+  - name: gold_items
+    relation:
+      database: '{{ target.catalog }}'
+      schema: default
+      identifier: gold_final
+    config:
+      unique_key: id
+      strategy: timestamp
+      updated_at: update_at
+      target_schema: gold
+      target_database: dbt
+      dbt_valid_to_current: "to_date('999-12-31')"
